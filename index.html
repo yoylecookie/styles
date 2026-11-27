@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>New song</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body {
+    position:relative;
+    background-image:none;
+    margin:0;
+    min-height:100vh;
+    font-family:"IBM Plex Serif", serif;
+    text-align:center;
+    color:white;
+}
+
+body::before {
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background-image:url(https://cdn.pixabay.com/photo/2016/09/19/22/46/lake-1681485_1280.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+}
+    
+    .glass-main {
+        border-radius:10px;
+        background-color:#0000000;
+        margin:20px;
+        margin-top:30px;
+        backdrop-filter: blur(10px);
+        border-top:solid #ffffff50 1px;
+        border-left:solid #ffffff50 1px;
+        box-shadow:#00000010 3px 3px 3px;
+        transition-duration:0.4s;
+    }
+    
+    .glass-main:hover {
+        backdrop-filter: blur(20px);
+        transform:translateY(-3px);
+    }
+    
+    img {
+        transition-duration:0.4s;
+    }
+    
+    img:hover {
+        transform:translateY(-10px);
+    }
+    
+    h1 {
+        font-family:"Corinthia", sans-serif;
+    }
+    
+    button {
+        border-width:4px;
+        border-color:#d6a62c;
+        width:200px;
+        padding:10px;
+        font-family:"IBM Plex Serif", serif;
+        border-radius:100px;
+        background-image:radial-gradient(white, #ECC65F);
+        color:#d6a62c;
+        box-shadow:#81651A 0px 0px 0px;
+        transition-duration:0.4s;
+    }
+    
+    button:hover {
+        box-shadow:#81651A 0px 7px 0px;
+        transform:translateY(-7px);
+    }
+
+    #lib .library-items {
+    display:flex;
+    gap:10px;
+    align-items:center;
+    justify-content:center;
+}
+
+    #lib > div > a > img {
+        border-radius:10px;
+        width:130px;
+    }
+</style>
+<body>
+<div class="glass-main">
+        <h1>Stylee</h1>
+        <p>Premade CSS Styles.</p>
+        <div style="margin-bottom:20px; color:#00000000;">12345</div>
+</div>
+<div class="glass-main" id="lib">
+    <h1>Library</h1>
+    <div class="library-items">
+        <a href='/lib/glass'>
+        <img src="https://file.garden/Z_Zkhskjxktxt43S/stylee/glass.png"></a>
+        
+    </div>
+    <div style="margin-bottom:20px; color:#00000000;">12345</div>
+</div>
+<script>
+    
+</script>
+</body>
+</html>
