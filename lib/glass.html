@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>New song</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body {
+    position:relative;
+    background-image:none;
+    margin:0;
+    min-height:100vh;
+    font-family:"IBM Plex Serif", serif;
+    text-align:center;
+    color:white;
+}
+
+body::before {
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background-image:url(https://cdn.pixabay.com/photo/2016/09/19/22/46/lake-1681485_1280.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+}
+    
+    .glass-main {
+        border-radius:10px;
+        background-color:#0000000;
+        margin:20px;
+        margin-top:30px;
+        backdrop-filter: blur(10px);
+        border-top:solid #ffffff50 1px;
+        border-left:solid #ffffff50 1px;
+        box-shadow:#00000010 3px 3px 3px;
+        transition-duration:0.4s;
+    }
+    
+    .glass-main:hover {
+        backdrop-filter: blur(20px);
+        transform:translateY(-3px);
+    }
+    
+    #h1 {
+        font-family:"Corinthia", sans-serif;
+    }
+    
+    .canvas {
+        background-image:url(https://cdn.pixabay.com/photo/2023/01/06/13/33/palace-7701252_1280.jpg);
+        border-radius:10px;
+        height:200px;
+    }
+    
+    button {
+        border-radius:10px;
+        background-color:#00000000;
+        padding:8px;
+        border:none;
+        backdrop-filter: blur(10px);
+        border-top:solid #ffffff50 1px;
+        border-left:solid #ffffff50 1px;
+        box-shadow:#00000010 3px 3px 3px;
+        transition-duration:0.4s;
+        color:white;
+    }
+    
+    button:hover {
+        padding:10px;
+        backdrop-filter: blur(20px);
+    }
+    
+    .button {
+        margin-top:90px;
+    }
+    
+    .button:hover {
+        margin-top:88px;
+    }
+</style>
+<body>
+<div class="glass-main">
+        <h1 id="h1">Glassmorphism</h1>
+        <p>A style made to imitate glass</p>
+        <div style="margin-bottom:20px; color:#00000000;">12345</div>
+</div>
+<button>Get full pack</button>
+<div class="glass-main">
+    <div style="margin:5px;">
+    <h1>Lorem impsum</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p>
+    <button>Get Glass Panel</button>
+    </div>
+    </div>
+<div class="glass-main">
+    <h1><b id="h1">La</b> button</h1>
+    <div class="canvas">
+        <button class="button">Lorem Impsum</button>
+    </div>
+    <button>Get button</button>
+</div>
+</body>
+</html>
